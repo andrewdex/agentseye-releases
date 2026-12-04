@@ -3,6 +3,15 @@
     <channel>
         <title>AgentsEye</title>
         <item>
+            <title>0.23.4</title>
+            <pubDate>Fri, 04 Dec 2026 07:50:00 -0600</pubDate>
+            <link>https://agentseye.app/</link>
+            <sparkle:version>110</sparkle:version>
+            <sparkle:shortVersionString>0.23.4</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+            <enclosure url="https://github.com/andrewdex/agentseye-releases/releases/download/v0.23.4/AgentsEye-0.23.4-110.dmg" length="11705558" type="application/octet-stream" sparkle:edSignature="EBc8uBXSPgRoFqxjrIpUULsvGGVT+fxBfAgwhGtKGK1Lfnwru9L4yNF9TOiRiQ6RwOHm62q9gHRxV+Pmq9QrBA=="/>
+        </item>
+        <item>
             <title>0.23.3</title>
             <pubDate>Thu, 03 Dec 2026 08:15:10 -0600</pubDate>
             <link>https://agentseye.app/</link>
@@ -19,15 +28,6 @@
             <sparkle:shortVersionString>0.23.2</sparkle:shortVersionString>
             <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
             <enclosure url="https://github.com/andrewdex/agentseye-releases/releases/download/v0.23.2/AgentsEye-0.23.2-108.dmg" length="12188766" type="application/octet-stream" sparkle:edSignature="2CHbvmBjqdOco4OvAWA920Y6DSacgnTWMW+QT71j+YwwrpTC3zR68CrgC2jduC+qMpVBmWYe0KdrL5ibEFS1BA=="/>
-        </item>
-        <item>
-            <title>0.23.1</title>
-            <pubDate>Tue, 27 Oct 2026 10:54:11 -0600</pubDate>
-            <link>https://agentseye.app/</link>
-            <sparkle:version>107</sparkle:version>
-            <sparkle:shortVersionString>0.23.1</sparkle:shortVersionString>
-            <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
-            <enclosure url="https://github.com/andrewdex/agentseye-releases/releases/download/v0.23.1/AgentsEye-0.23.1-107.dmg" length="11924893" type="application/octet-stream" sparkle:edSignature="CRwt7YerHy9FnhWBEqJbh8A5nJsQmcO9w0r7XO2AVVSckZdFGJyvEr+JVt24xOu9NmDW4OEKawoKxsgtIYw6Dg=="/>
         </item>
     </channel>
 </rss>
